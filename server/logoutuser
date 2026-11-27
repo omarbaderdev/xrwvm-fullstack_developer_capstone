@@ -1,0 +1,5 @@
+$ curl -X GET "https://omarbadermai-8000.theianext-0-labs-prod-misc-tools-us-east-0.proxy.cognitiveclass.ai/djangoapp/logout"
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100    16  100    16    0     0    101      0 --:--:-- --:--:-- --:--:--   101
+{"userName": ""}
